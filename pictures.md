@@ -1,11 +1,16 @@
 ## gif
-![Image](https://github.com/user-attachments/assets/2cc967ec-ff20-4c23-9d15-e7c7b91b6d70)
-
-![Image](https://github.com/user-attachments/assets/f297bc31-dc69-4aa0-a52c-89183ea150d1)
-
-![Image](https://github.com/user-attachments/assets/61e1c4ce-e6a5-49ec-a82b-37862204aa46)
-
-![Image](https://github.com/user-attachments/assets/d682c11e-4386-4939-9d3f-4f58bac6ddca)
+- リスト切替  
+![Image](https://github.com/user-attachments/assets/0dcf05cf-22d1-4dda-bbe8-2afd4c1b3e38)
+- 選べる管理型  
+![Image](https://github.com/user-attachments/assets/0f227cfe-0645-4844-8333-bc088aecbf20)
+- テンプレート機能  
+![Image](https://github.com/user-attachments/assets/471a911f-2ec1-4286-8967-b9ac04467de8)
+- 履歴機能  
+![Image](https://github.com/user-attachments/assets/231db4b0-c668-4f27-89b4-2c78c97177ce)
+- 直感的ソート  
+![Image](https://github.com/user-attachments/assets/d885e610-e3c3-4dd0-8cf9-92aeb4dfa5fa)
+- LINE転送機能  
+![Image](https://github.com/user-attachments/assets/b57d601f-8445-4903-a1ea-e8d08b79e104)
 
 ## ER-diagram
 - svg
