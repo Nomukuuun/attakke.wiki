@@ -14,6 +14,4 @@
 
 ## ER-diagram
 - svg
-![Image](https://github.com/user-attachments/assets/1bf14231-998d-4542-a4f4-77532ba4fe75)
-- png
-![Image](https://github.com/user-attachments/assets/1d1aadb9-d8b3-4a6b-a1de-f9ef8a940175)
+![Image](https://github.com/user-attachments/assets/359f2410-877a-4f6a-bf60-9e7bacb716a8)
